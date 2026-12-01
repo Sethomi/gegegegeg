@@ -2,7 +2,7 @@ import os
 import telebot
 
 BOT_TOKEN = os.environ.get('BOT_TOKEN')
-GROUP_ID = -5473164958
+GROUP_ID = -1005760065512
 
 if not BOT_TOKEN:
     raise RuntimeError("BOT_TOKEN environment variable is not set")
